@@ -1,5 +1,4 @@
 # enterprise-networking-home-lab
-# Enterprise Networking Home Lab
 
 ## Project Overview
 
